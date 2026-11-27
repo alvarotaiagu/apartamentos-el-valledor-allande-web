@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Prueba del módulo lugar · El Valledor</title>
+<!-- Página de prueba del agente Lugar 3D (no es parte de la web). Solo el módulo, con las variables de #lugar de
+     css/base.css copiadas a mano. Servir la carpeta de la web en el 8982 y abrir
+     http://localhost:8982/scripts/lugar-prueba.html  (añadir ?fps, ?hora=09:20, ?fecha=2026-06-21, ?sin-webgl, ?ligera). -->
+<style>
+  :root { --fondo: #EFF2EC; --texto: #17211D; --texto-suave: #4A5650; --linea: #CBD3C8; --marca: #D8A800;
+          --letra-titular: "Be Vietnam Pro", system-ui, sans-serif; --letra-texto: "Kumbh Sans", system-ui, sans-serif; --letra-cifras: "Bai Jamjuree", system-ui, sans-serif;
+          --gutter: clamp(16px, 3.4vw, 44px); --ancho: 1320px; --cabecera: 0px; }
+  #lugar { --fondo: #0F2425; --superficie: #14302F; --texto: #ECF1EC; --texto-suave: #AFC0B9; --linea: #2A4747; --acento: #D8A800; --acento-texto: #E3B72A; --marca: #D8A800; --foco: #E3B72A;
+           color-scheme: dark; background: var(--fondo); color: var(--texto); padding-top: 72px; }
+  html, body { overflow-x: clip; }
+  body { margin: 0; background: var(--fondo); color: var(--texto); font-family: var(--letra-texto); line-height: 1.6; }
+  .relleno { height: 110vh; display: grid; place-items: center; color: var(--texto-suave); }
+  #lugar > h2, #lugar > p { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--gutter); font-family: var(--letra-titular); }
+  #lugar > p { margin-bottom: 28px; font-family: var(--letra-texto); color: var(--texto-suave); }
+</style>
+<link rel="stylesheet" href="../css/lugar.css">
+<script src="../js/ahora.js" defer></script>
+<script src="../js/lugar.js" defer></script>
+</head>
+<body>
+  <div class="relleno">(arriba: la casa)</div>
+  <section id="lugar">
+    <h2>El valle del oro</h2>
+    <p>Texto de entrada de la sección (lo escribe Web).</p>
+    <div data-modulo="lugar"><div class="respaldo"><p>Respaldo de Web (sin JS).</p></div></div>
+  </section>
+  <div class="relleno" id="despues">(abajo: qué hay detrás de cada sierra)</div>
+  <script>
+    addEventListener('DOMContentLoaded', function () {
+      var el = document.querySelector('[data-modulo="lugar"]');
+      var movimiento = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.__lugar = window.Valledor.lugar.montar(el, { movimiento: movimiento, densidad: 'cargada' });
+    });
+  </script>
+</body>
+</html>

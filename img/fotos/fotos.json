@@ -1,0 +1,419 @@
+[
+ {
+  "nombre": "casa",
+  "ancho": 2048,
+  "alto": 1536,
+  "anchos": [
+   640,
+   1024,
+   1600,
+   2048
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "La-Casa-2.jpg",
+  "interior": false,
+  "nitidez": 0.76
+ },
+ {
+  "nombre": "casa-lado",
+  "ancho": 1280,
+  "alto": 936,
+  "anchos": [
+   480,
+   800,
+   1280
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "La-Casa-1.jpg",
+  "interior": false,
+  "nitidez": 0.57
+ },
+ {
+  "nombre": "ventana",
+  "ancho": 3200,
+  "alto": 1800,
+  "anchos": [
+   640,
+   1024,
+   1600,
+   2400,
+   3200
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "la_casa_4.jpg",
+  "interior": false,
+  "nitidez": 0.73
+ },
+ {
+  "nombre": "jardin",
+  "ancho": 960,
+  "alto": 720,
+  "anchos": [
+   480,
+   800,
+   960
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "comunes_1.jpg",
+  "interior": false,
+  "nitidez": 0.69
+ },
+ {
+  "nombre": "emparrado",
+  "ancho": 1280,
+  "alto": 915,
+  "anchos": [
+   480,
+   800,
+   1280
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "Home_7.jpg",
+  "interior": false,
+  "nitidez": 0.55
+ },
+ {
+  "nombre": "valle",
+  "ancho": 2272,
+  "alto": 1704,
+  "anchos": [
+   640,
+   1024,
+   1600,
+   2272
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "El-Valledor-6.jpg",
+  "interior": false,
+  "nitidez": 0.66
+ },
+ {
+  "nombre": "nubes",
+  "ancho": 1280,
+  "alto": 960,
+  "anchos": [
+   480,
+   800,
+   1280
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "El-Valledor-15.jpg",
+  "interior": false,
+  "nitidez": 0.63
+ },
+ {
+  "nombre": "tremao",
+  "ancho": 960,
+  "alto": 720,
+  "anchos": [
+   480,
+   800,
+   960
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "el_valledor_7.jpg",
+  "interior": false,
+  "nitidez": 0.89
+ },
+ {
+  "nombre": "campel",
+  "ancho": 1280,
+  "alto": 856,
+  "anchos": [
+   480,
+   800,
+   1280
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "Entorno-Braña-del-Campel.jpg",
+  "interior": false,
+  "nitidez": 0.53
+ },
+ {
+  "nombre": "muniellos",
+  "ancho": 1280,
+  "alto": 960,
+  "anchos": [
+   480,
+   800,
+   1280
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "Suroccidente-17.jpg",
+  "interior": false,
+  "nitidez": 1.0
+ },
+ {
+  "nombre": "camino",
+  "ancho": 768,
+  "alto": 1024,
+  "anchos": [
+   480,
+   768
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "Peregrino-1.jpg",
+  "interior": false,
+  "nitidez": 0.67
+ },
+ {
+  "nombre": "mapa-ruta",
+  "ancho": 960,
+  "alto": 685,
+  "anchos": [
+   480,
+   960
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "maparuta.jpg",
+  "interior": false,
+  "nitidez": 0.67
+ },
+ {
+  "nombre": "desayuno-bizcocho",
+  "ancho": 960,
+  "alto": 540,
+  "anchos": [
+   480,
+   960
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "desayuno_1.jpg",
+  "interior": false,
+  "nitidez": 0.69
+ },
+ {
+  "nombre": "desayuno-pan",
+  "ancho": 960,
+  "alto": 540,
+  "anchos": [
+   480,
+   960
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "desayuno_2.jpg",
+  "interior": false,
+  "nitidez": 0.55
+ },
+ {
+  "nombre": "desayuno-galletas",
+  "ancho": 960,
+  "alto": 540,
+  "anchos": [
+   480,
+   960
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "desayuno_3.jpg",
+  "interior": false,
+  "nitidez": 0.56
+ },
+ {
+  "nombre": "bodega-dormitorio",
+  "ancho": 1600,
+  "alto": 1023,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1600
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "Bodega-de-Sierra-1.jpg",
+  "interior": true,
+  "nitidez": 0.75
+ },
+ {
+  "nombre": "bodega-comedor",
+  "ancho": 1600,
+  "alto": 1070,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1600
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "Bodega-de-Sierra-2.jpg",
+  "interior": true,
+  "nitidez": 0.77
+ },
+ {
+  "nombre": "bodega-salon",
+  "ancho": 1600,
+  "alto": 1071,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1600
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "Bodega-de-Sierra-3.jpg",
+  "interior": true,
+  "nitidez": 0.6
+ },
+ {
+  "nombre": "parra-salon",
+  "ancho": 1600,
+  "alto": 1071,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1600
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "La-Parra-1.jpg",
+  "interior": true,
+  "nitidez": 0.62
+ },
+ {
+  "nombre": "parra-cocina",
+  "ancho": 1600,
+  "alto": 1071,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1600
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "La-Parra-2.jpg",
+  "interior": true,
+  "nitidez": 0.55
+ },
+ {
+  "nombre": "parra-comedor",
+  "ancho": 1600,
+  "alto": 1070,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1600
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "La-Parra-3.jpg",
+  "interior": true,
+  "nitidez": 0.67
+ },
+ {
+  "nombre": "parra-dormitorio",
+  "ancho": 1600,
+  "alto": 1200,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1600
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "La-Parra-4.jpg",
+  "interior": true,
+  "nitidez": 0.81
+ },
+ {
+  "nombre": "parra-dormitorio-2",
+  "ancho": 1600,
+  "alto": 1202,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1600
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "La-Parra-5.jpg",
+  "interior": true,
+  "nitidez": 1.08
+ },
+ {
+  "nombre": "parra-chimenea",
+  "ancho": 920,
+  "alto": 360,
+  "anchos": [
+   480,
+   920
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "La-Parra1.jpg",
+  "interior": true,
+  "nitidez": 0.57
+ },
+ {
+  "nombre": "madrono-cocina",
+  "ancho": 1600,
+  "alto": 1071,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1600
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "El-Madroño-1.jpg",
+  "interior": true,
+  "nitidez": 0.6
+ },
+ {
+  "nombre": "madrono-salon",
+  "ancho": 1600,
+  "alto": 1071,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1600
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "El-Madroño-2.jpg",
+  "interior": true,
+  "nitidez": 0.57
+ },
+ {
+  "nombre": "madrono-comedor",
+  "ancho": 1600,
+  "alto": 1071,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1600
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "El-Madroño-3.jpg",
+  "interior": true,
+  "nitidez": 0.55
+ },
+ {
+  "nombre": "madrono-bano",
+  "ancho": 1600,
+  "alto": 1071,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1600
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "El-Madroño-4.jpg",
+  "interior": true,
+  "nitidez": 0.53
+ },
+ {
+  "nombre": "madrono-dormitorio",
+  "ancho": 1600,
+  "alto": 1202,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1600
+  ],
+  "origen": "Apartamentos Rurales El Valledor (su web)",
+  "fuente": "El-Madroño-5.jpg",
+  "interior": true,
+  "nitidez": 0.81
+ }
+]

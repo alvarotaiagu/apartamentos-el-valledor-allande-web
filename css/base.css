@@ -1,0 +1,131 @@
+/* El Valledor · «Las cuatro sierras» · base: variables, letras, botones, foco y utilidades.
+   VARIABLES COMUNES del contrato con Lugar 3D (las define la Web; Lugar solo las LEE): --fondo, --superficie, --texto,
+   --texto-suave, --marca, --acento, --linea, --letra-titular, --letra-texto, --letra-cifras (y --acento-texto, --foco,
+   --gutter, --ancho, --cabecera). Dentro de #lugar, que es OSCURA, se redefinen para fondo oscuro.
+   Un solo tema, claro, de niebla de valle; un solo acento: el oro del logo. Contraste: node scripts/paleta.mjs. */
+:root {
+  /* el oro del logo, medido en ref/origen/web/cropped-logo.png: rgb(216,168,0) */
+  --marca: #D8A800;            /* oro puro: el nombre grande, la llave, los detalles y el fondo de los botones */
+  --acento: #D8A800;           /* botón principal: oro con texto de tinta (APCA: tinta Lc 58 frente a blanco Lc 48) */
+  --acento-fuerte: #C49800;    /* botón al pasar */
+  --sobre-acento: #17211D;     /* el texto sobre el oro */
+  --acento-texto: #765A00;     /* el oro oscurecido (mismo matiz) para texto y enlaces sobre los fondos claros */
+  --foco: #765A00;
+  --fondo: #EFF2EC;            /* niebla de valle: gris verdoso muy claro, frío */
+  --fondo-2: #E4E9E1;          /* tramo alterno */
+  --superficie: #F8FAF6;       /* cajas */
+  --texto: #17211D;            /* pizarra verdosa, casi negra */
+  --texto-suave: #4A5650;
+  --linea: #CBD3C8;
+  --linea-fuerte: #97A398;
+  /* las cuatro sierras del logo, de cerca a lejos (medidas en el PNG) */
+  --sierra-1: #187E42;         /* verde vivo: la de delante */
+  --sierra-2: #2A543C;         /* verde oscuro */
+  --sierra-3: #5A6C30;         /* oliva */
+  --sierra-4: #606024;         /* oliva de la cumbre lejana */
+  --verde-texto: #2A543C;      /* «apartamentos» y los rótulos en verde */
+  /* la ramita de brezo del logo (morado medido y saturado lo justo para que no se ensucie) */
+  --brezo: #7E4677;
+  --brezo-pasado: #8C6F78;
+  --brezo-boton: #B48AAE;
+  --brezo-tallo: #5E5A44;
+  --brezo-hoja: #4F6B3E;
+  /* materiales de la casa */
+  --revoco: #E6BC98;
+  --pizarra: #4A5357;
+  --castano: #7A4E2C;
+
+  --letra-titular: "Be Vietnam Pro", "Vietnam reserva", system-ui, sans-serif;
+  --letra-texto: "Kumbh Sans", "Kumbh reserva", system-ui, sans-serif;
+  --letra-cifras: "Bai Jamjuree", "Kumbh Sans", system-ui, sans-serif;
+  --letra-mano: "Caveat Brush", "Segoe Print", "Bradley Hand", cursive;
+
+  --gutter: clamp(16px, 3.4vw, 44px);
+  --ancho: 1320px;
+  --cabecera: 68px;
+  --radio: 4px;                /* fotos */
+  --radio-caja: 10px;          /* cajas y fichas */
+  --pildora: 999px;            /* botones y mandos: la punta redonda del pincel */
+  --suave: cubic-bezier(.22, 1, .36, 1);
+  --seccion: clamp(4.5rem, 10vw, 8.5rem);
+}
+
+/* #lugar es OSCURA siempre: el valle de noche, en el petróleo de su web (#002627). Lugar 3D lee estas. */
+#lugar {
+  --fondo: #0F2425;
+  --fondo-2: #14302F;
+  --superficie: #183636;
+  --texto: #ECF1EC;
+  --texto-suave: #AFC0B9;
+  --linea: #2A4747;
+  --linea-fuerte: #46625F;
+  --acento: #D8A800;
+  --sobre-acento: #17211D;
+  --acento-texto: #E3B72A;     /* el oro sobre el petróleo sí se lee como texto (≥ 7:1) */
+  --marca: #D8A800;
+  --foco: #E3B72A;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; overflow-x: clip; scroll-padding-top: calc(var(--cabecera) + 12px); }
+body { margin: 0; background: var(--fondo); color: var(--texto); font-family: var(--letra-texto); font-size: 1.0625rem; line-height: 1.6; overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+img, svg, picture { display: block; max-width: 100%; }
+img { height: auto; }
+h1, h2, h3, h4, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+a { color: var(--acento-texto); text-decoration-thickness: 1px; text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: 2px; }
+button { font: inherit; color: inherit; cursor: pointer; }
+table { border-collapse: collapse; width: 100%; }
+small { font-size: .86em; }
+[hidden] { display: none !important; }
+::selection { background: var(--marca); color: var(--sobre-acento); }
+
+.vh { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.saltar { position: fixed; left: 12px; top: -80px; z-index: 200; padding: .7rem 1.1rem; background: var(--texto); color: var(--fondo); border-radius: var(--pildora); }
+.saltar:focus { top: 12px; }
+.sprite { position: absolute; }
+.ico { flex: none; fill: currentColor; }
+.cifra { font-family: var(--letra-cifras); font-variant-numeric: tabular-nums lining-nums; }
+
+.env { width: 100%; max-width: var(--ancho); margin-inline: auto; padding-inline: var(--gutter); }
+
+/* titulares: Be Vietnam Pro fina; el nombre de la casa va en la manuscrita (trazados) */
+.sec-tit { font-family: var(--letra-titular); font-weight: 300; font-size: clamp(2rem, 4.4vw, 3.5rem); line-height: 1.07; letter-spacing: -.03em; text-wrap: balance; max-width: 20ch; }
+.sec-sub { margin-top: 1.1rem; max-width: 60ch; font-size: clamp(1.06rem, 1.25vw, 1.18rem); color: var(--texto-suave); text-wrap: pretty; }
+.sub-tit { font-family: var(--letra-titular); font-weight: 500; font-size: 1.15rem; letter-spacing: -.01em; }
+.fino { margin-top: 1.4rem; max-width: 78ch; font-size: .9rem; color: var(--texto-suave); }
+.enlace { display: inline-flex; align-items: center; gap: .35rem; font-weight: 600; }
+
+/* botones: píldoras, como la punta redonda del pincel */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; min-height: 48px; padding: .72rem 1.45rem; border: 1.5px solid transparent; border-radius: var(--pildora); font-family: var(--letra-texto); font-weight: 600; font-size: 1rem; line-height: 1.1; text-decoration: none; white-space: nowrap; transition: background-color .2s ease, border-color .2s ease, color .2s ease, transform .16s var(--suave); }
+.btn:active { transform: scale(.97); }
+.btn--oro { background: var(--acento); color: var(--sobre-acento); }
+.btn--linea { border-color: var(--linea-fuerte); color: var(--texto); background: transparent; }
+.btn--grande { min-height: 56px; padding-inline: 1.8rem; font-size: 1.06rem; }
+@media (hover: hover) and (pointer: fine) {
+  .btn--oro:hover { background: var(--acento-fuerte); }
+  .btn--linea:hover { border-color: var(--texto); }
+}
+
+/* tablas */
+.tabla-caja { overflow-x: auto; }
+.tabla th, .tabla td { padding: .72rem .9rem .72rem 0; text-align: left; vertical-align: top; }
+.tabla thead th { font-size: .82rem; font-weight: 600; color: var(--texto-suave); border-bottom: 1px solid var(--linea-fuerte); }
+.tabla tbody tr + tr { border-top: 1px solid var(--linea); }
+.tabla th[scope="row"] { font-weight: 600; }
+.tabla th small { display: block; font-weight: 400; color: var(--texto-suave); }
+
+/* el foco del teclado. Sin JS: contorno redondeado en el oro de texto. Con JS (html.foco-propio): un marco fino y,
+   debajo, una pincelada de sierra que se afina en las puntas, dibujada por main.js alrededor de lo enfocado. */
+:focus-visible { outline: 2px solid var(--foco); outline-offset: 3px; border-radius: 6px; }
+html.foco-propio :focus-visible { outline-color: transparent; }
+.foco-sierra { position: absolute; left: 0; top: 0; z-index: 120; pointer-events: none; overflow: visible; color: var(--foco); opacity: 0; }
+.foco-sierra.es-fijo { position: fixed; }
+.foco-sierra.es-visible { opacity: 1; }
+.foco-sierra__marco { fill: none; stroke: currentColor; stroke-width: 1.5; }
+.foco-sierra__trazo { fill: currentColor; stroke: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+}

@@ -1,0 +1,237 @@
+{
+ "_fuente": "ref/DATOS-VALLEDOR.md (leídos el 2026-11-27) y sus textos (ref/raw/textos1.txt, textos2.txt). Lo que no está ahí va a PENDIENTES.md.",
+ "nombre": "Apartamentos Rurales El Valledor",
+ "corto": "El Valledor",
+ "lema": "Apartamentos Rurales en el Valle del Silencio",
+ "web": "https://apartamentoselvalledor.com",
+ "registro": "AR0801",
+ "categoria": "apartamento rural de 3 llaves",
+ "llaves": 3,
+ "plazasRegistro": 10,
+ "titular": {
+  "nombre": "María del Rosario Blanco Álvarez",
+  "nif": "71874416Z",
+  "domicilio": "Calle Tremado s/n, 33887 Allande (Asturias)"
+ },
+ "lugar": {
+  "calle": "Calle Tremado s/n",
+  "pueblo": "Tremado",
+  "puebloLocal": "Tremao",
+  "cp": "33887",
+  "municipio": "Allande",
+  "provincia": "Asturias",
+  "valle": "el valle del río Valledor"
+ },
+ "contacto": {
+  "telefono": {
+   "texto": "669 882 989",
+   "tel": "+34669882989"
+  },
+  "correo": "reservas@apartamentoselvalledor.com"
+ },
+ "precios": {
+  "camaExtra": 10,
+  "iva": "IVA incluido",
+  "tarifa": "tarifa única todo el año"
+ },
+ "apartamentos": [
+  {
+   "id": "bodega",
+   "nombre": "Bodega de Sierra",
+   "planta": "abajo",
+   "fue": "la bodega",
+   "fueLargo": "La bodega de la casa, en la planta «terreira»: parte de sus muros están bajo tierra, que era lo que mejor guardaba el vino.",
+   "nota": "El vino salía de las viñas de las laderas del río Oro, algunas tan antiguas que aparecen en documentos del siglo XI.",
+   "precio": 90,
+   "personas": [
+    2,
+    4
+   ],
+   "personasTxt": "2 a 4",
+   "camas": [
+    {
+     "tipo": "Cama doble",
+     "medida": "1,35"
+    },
+    {
+     "tipo": "Sofá cama",
+     "medida": "1,35"
+    }
+   ],
+   "dormitorios": 1,
+   "salon": "Salón cocina con chimenea, amplio y acogedor",
+   "equipo": [
+    "lavadora",
+    "lavavajillas",
+    "microondas",
+    "nevera",
+    "menaje4"
+   ],
+   "fotos": [
+    "bodega-salon",
+    "bodega-comedor",
+    "bodega-dormitorio"
+   ]
+  },
+  {
+   "id": "parra",
+   "nombre": "La Parra",
+   "planta": "medio",
+   "fue": "la vivienda",
+   "fueLargo": "La planta donde vivía la familia.",
+   "nota": "Se llama así por las parras o emparrados: pérgolas de madera por donde trepaban las vides y daban sombra a los caminos y las caleyas.",
+   "precio": 120,
+   "personas": [
+    4,
+    6
+   ],
+   "personasTxt": "4 a 6",
+   "personasNota": "su ficha dice «ideal para 4»",
+   "camas": [
+    {
+     "tipo": "Cama doble",
+     "medida": "1,35"
+    },
+    {
+     "tipo": "Dos camas unidas",
+     "medida": "90"
+    }
+   ],
+   "dormitorios": 2,
+   "salon": "Salón con chimenea y cocina con vistas: los amaneceres, desde ahí",
+   "equipo": [
+    "lavadora",
+    "lavavajillas",
+    "horno",
+    "microondas",
+    "nevera",
+    "menaje6"
+   ],
+   "fotos": [
+    "parra-salon",
+    "parra-chimenea",
+    "parra-cocina",
+    "parra-comedor",
+    "parra-dormitorio",
+    "parra-dormitorio-2"
+   ]
+  },
+  {
+   "id": "madrono",
+   "nombre": "El Madroño",
+   "planta": "arriba",
+   "fue": "el pajar",
+   "fueLargo": "El pajar o «parreiro», donde se guardaba la hierba seca del verano para el ganado en invierno. Hoy, bajo la cubierta de madera, es el más luminoso.",
+   "nota": "El madroño es muy común en el Valledor. Sus frutos, los «borrachines», llevan tanto azúcar que conviene comer solo uno.",
+   "precio": 90,
+   "personas": [
+    2,
+    4
+   ],
+   "personasTxt": "2 a 4",
+   "camas": [
+    {
+     "tipo": "Cama doble",
+     "medida": "1,35"
+    },
+    {
+     "tipo": "Sofá cama",
+     "medida": "1,35"
+    }
+   ],
+   "dormitorios": 1,
+   "salon": "Salón cocina con chimenea y vistas al valle del río Valledor y a la sierra",
+   "equipo": [
+    "lavadora",
+    "lavavajillas",
+    "microondas",
+    "nevera",
+    "menaje"
+   ],
+   "fotos": [
+    "madrono-salon",
+    "madrono-cocina",
+    "madrono-comedor",
+    "madrono-dormitorio",
+    "madrono-bano"
+   ]
+  }
+ ],
+ "comunes": [
+  {
+   "icono": "jardin",
+   "nombre": "Jardín con mesas",
+   "detalle": "Zona verde ajardinada para descansar o leer."
+  },
+  {
+   "icono": "estrellas",
+   "nombre": "Cielo de estrellas",
+   "detalle": "En las noches de verano, desde el jardín."
+  },
+  {
+   "icono": "cuna",
+   "nombre": "Cuna",
+   "detalle": "Bajo petición (ficha de Turismo Asturias)."
+  },
+  {
+   "icono": "tele",
+   "nombre": "Televisión",
+   "detalle": "Según la ficha de Turismo Asturias."
+  },
+  {
+   "icono": "senda",
+   "nombre": "Rutas a pie y en coche",
+   "detalle": "Al llegar, te cuentan las que van con lo que te gusta."
+  }
+ ],
+ "desayuno": {
+  "texto": "Productos de casa para el desayuno.",
+  "productos": [
+   "kiwi de su huerta",
+   "miel del Valledor",
+   "mermeladas caseras de arándano y de tomate",
+   "galletas caseras",
+   "café, cacao, té y leche"
+  ],
+  "nota": "Cómo se sirve y si tiene precio aparte, por confirmar."
+ },
+ "valle": {
+  "oro": "Los romanos movieron montañas enteras con la «ruina montium» para sacar oro (dice la casa que sus huellas se ven todavía): de ahí Valle del Oro, «Territorio d'Or» en los documentos más antiguos.",
+  "buey": "Cuenta la leyenda que, al irse con prisa, los romanos dejaron tesoros escondidos, entre ellos un buey de oro.",
+  "silencio": "En la segunda mitad del siglo XX la emigración y la presa de Salime, de los años cincuenta, lo dejaron casi vacío: por eso lo llaman Valle del Silencio.",
+  "patrimonio": "Cortines, molinos, maquilas, fuentes, hórreos y paneras de estilo Allande."
+ },
+ "peregrinos": {
+  "camino": "Camino Primitivo",
+  "taxi": "Te recogen en Berducedo a la hora que les digas y te llevan al mismo punto para que sigas tu camino.",
+  "etapas": [
+   [
+    "Pola de Allande",
+    "Berducedo"
+   ],
+   [
+    "Borres",
+    "Berducedo"
+   ]
+  ],
+  "desayuno": "Bizcochos, tartas y mermeladas caseras para empezar la etapa.",
+  "precio": null
+ },
+ "llegar": [
+  {
+   "desde": "Oviedo",
+   "sitio": "oviedo",
+   "texto": "A-63 hacia A Coruña y salida a Cangas del Narcea; AS-15 hasta el Puente del Infierno y, a la derecha, AS-14 a Pola de Allande. Por el puerto del Palo hasta Berducedo y allí, ALL-6 hacia Villarpedre hasta el cartel de Tremao, a la izquierda."
+  },
+  {
+   "desde": "Madrid",
+   "sitio": null,
+   "texto": "A-6 hasta la salida 371 (Bembibre, Toreno); por Toreno y Villablino (CL-631, CL-626) al puerto de Cerredo. AS-15 hasta La Regla de Perandones y AS-29 al Pozo de las Mujeres Muertas; arriba, a la derecha hacia Fonteta y San Salvador, y ALL-6 hasta el cartel de Tremao."
+  },
+  {
+   "desde": "Lugo",
+   "sitio": "lugo",
+   "texto": "LU-530 por A Fonsagrada. Pasado Fonfría, o por el puerto del Acebo (AS-28) a Grandas de Salime y AS-14 a Berducedo, y allí ALL-6; o hacia San Antolín de Ibias (AS-210) y AS-29 por el Pozo de las Mujeres Muertas hacia Berducedo, hasta el desvío de Tremao."
+  }
+ ]
+}

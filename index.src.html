@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Propuesta de web para Apartamentos Rurales El Valledor (Tremado, Allande). No encargada: en local, sin publicar.
+     Se edita index.src.html y partes/; index.html lo genera construir.mjs. -->
+<title>El Valledor · Apartamentos rurales en Tremado, Allande (Asturias)</title>
+<meta name="description" content="Tres apartamentos rurales de 3 llaves en una casa de labranza del siglo XIX, en Tremado (Allande), en el valle del río Valledor: el Valle del Silencio.">
+<meta property="og:title" content="El Valledor · Apartamentos rurales en el Valle del Silencio">
+<meta property="og:description" content="Bodega de Sierra, La Parra y El Madroño: tres apartamentos con chimenea en una casa del siglo XIX de Tremado, Allande.">
+<!--parte:partes/cabeza.html-->
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<!--parte:partes/iconos.html-->
+<!--parte:partes/cabecera.html-->
+
+<main id="contenido">
+
+  <!-- 1. PORTADA «Las cuatro sierras»: los cuatro trazos del logo son las cumbres reales que se ven desde la casa
+       (data/lugar-cumbres.json, de Lugar 3D). Arrastrar gira el horizonte; al bajar, las sierras se separan y aparece
+       la vista de la ventana. El dibujo de abajo es el respaldo fijo (sin JS, sin movimiento): js/sierras.js lo redibuja. -->
+  <section class="portada" id="portada" aria-labelledby="t-portada">
+    <div class="portada__fijo" id="portada-fijo">
+      <div class="env portada__texto" id="portada-texto">
+        <h1 class="rotulo" id="t-portada"><span class="vh">El Valledor, apartamentos rurales</span>
+<!--rotulo-->
+        </h1>
+        <p class="portada__sub">Tres apartamentos en una casa de labranza del siglo&nbsp;XIX, en Tremado (Allande), en el valle del río Valledor.</p>
+        <p class="portada__acc">
+          <a class="btn btn--oro" href="#reservar">Ver fechas</a>
+          <a class="btn btn--linea" href="#apartamentos">Los tres apartamentos</a>
+        </p>
+      </div>
+      <div class="portada__lienzo" id="sierras" data-modulo="sierras">
+<!--sierras-respaldo-->
+      </div>
+<!--brezo-->
+      <div class="giro" id="giro" hidden>
+        <p class="giro__rumbo" id="giro-rumbo" aria-hidden="true"></p>
+        <p class="giro__ayuda" id="giro-ayuda">Arrastra el horizonte para girar los 360° desde la casa.</p>
+      </div>
+      <p class="portada__pie-foto" id="pie-ventana" aria-hidden="true">La sierra del Valledor, desde la ventana de la casa: sus cumbres son los cuatro trazos.</p>
+    </div>
+  </section>
+
+  <!-- 2. LA CASA -->
+  <section class="casa" id="casa" aria-labelledby="t-casa">
+    <!--separador:casa-->
+    <div class="env casa__in">
+      <figure class="casa__foto">
+        <img data-foto="casa" alt="La casa: fachada de revoco color salmón con esquinas y zócalo de pizarra, tejado de pizarra con dos chimeneas, ventanas y contraventanas de madera y árboles delante" sizes="(max-width: 899px) 100vw, 66vw">
+      </figure>
+      <div class="casa__texto">
+        <h2 class="sec-tit" id="t-casa">Una casa de labranza del siglo&nbsp;XIX</h2>
+        <p class="casa__intro">La restauraron con lo que da el valle: <b>castaño</b> y <b>roble</b> para las maderas, <b>pizarra</b> para las esquinas y el tejado. De lo que fue cada planta salieron los tres apartamentos.</p>
+<!--materiales-->
+      </div>
+      <figure class="casa__jardin">
+        <img data-foto="jardin" alt="El jardín de la casa: césped, un arce rojo, mesas y bancos de madera y las montañas al fondo" sizes="(max-width: 899px) 92vw, 30vw">
+        <figcaption>El jardín, con sus mesas. En las noches de verano, el cielo lleno de estrellas.</figcaption>
+      </figure>
+      <figure class="casa__vista">
+        <img data-foto="ventana" alt="La vista desde una ventana de la casa: las contraventanas abiertas, árboles y un tejado de pizarra delante y la sierra con una nube posada en la cumbre" sizes="(max-width: 899px) 92vw, 40vw">
+        <figcaption>La sierra del Valledor desde la ventana: la que dibujan los cuatro trazos de la portada.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 3. LOS TRES APARTAMENTOS: la casa en corte (bodega abajo, vivienda, pajar arriba) -->
+  <section class="aptos" id="apartamentos" aria-labelledby="t-aptos">
+    <!--separador:aptos-->
+    <div class="env">
+      <h2 class="sec-tit" id="t-aptos">Tres plantas, tres apartamentos</h2>
+      <p class="sec-sub">Cada uno ocupa lo que fue una planta de la casa. Los tres tienen chimenea y cocina, y el precio es el mismo todo el año.</p>
+<!--corte-->
+<!--vistazo-->
+<!--galeria-->
+    </div>
+  </section>
+
+  <!-- 4. EL DESAYUNO DE CASA -->
+  <section class="desayuno" id="desayuno" aria-labelledby="t-desayuno">
+    <div class="env desayuno__in">
+<!--desayuno-->
+    </div>
+  </section>
+
+  <!-- 5. EL VALLE DEL ORO: el 3D (módulo del agente Lugar 3D; aquí solo el hueco y su respaldo). Sección OSCURA. -->
+  <section class="lugar" id="lugar" aria-labelledby="t-lugar">
+    <div class="env lugar__cab">
+      <h2 class="sec-tit" id="t-lugar">El valle del oro</h2>
+<!--valle-->
+    </div>
+    <div data-modulo="lugar">
+<!--lugar-respaldo-->
+    </div>
+  </section>
+
+  <!-- 6. QUÉ HAY DETRÁS DE CADA SIERRA: el horizonte-brújula (distancias de OSRM, rumbos reales desde la casa) -->
+  <section class="alrededor" id="alrededor" aria-labelledby="t-alrededor">
+    <!--separador:alrededor-->
+    <div class="env">
+      <h2 class="sec-tit" id="t-alrededor">Qué hay detrás de cada sierra</h2>
+      <p class="sec-sub">Cada sitio está en su rumbo real desde la casa, sobre las mismas cumbres de la portada. Gira el horizonte o elige uno.</p>
+<!--distancias-->
+    </div>
+  </section>
+
+  <!-- 7. PEREGRINOS -->
+  <section class="peregrinos" id="peregrinos" aria-labelledby="t-peregrinos">
+    <!--separador:peregrinos-->
+    <div class="env peregrinos__in">
+<!--peregrinos-->
+    </div>
+  </section>
+
+  <!-- 8. RESERVAR: simulador marcado (no tienen motor de reservas) -->
+  <section class="reservar" id="reservar" aria-labelledby="t-reservar">
+    <!--separador:reservar-->
+    <div class="env">
+      <h2 class="sec-tit" id="t-reservar">Elige fechas</h2>
+<!--reserva-->
+    </div>
+  </section>
+
+  <!-- 9. CÓMO LLEGAR Y CONTACTO -->
+  <section class="contacto" id="contacto" aria-labelledby="t-contacto">
+<!--contacto-->
+  </section>
+
+</main>
+
+<!--parte:partes/pie.html-->
+
+<!--datos-->
+<script src="js/ahora.js" defer></script>
+<script src="js/pincel.js" defer></script>
+<script src="js/sierras.js" defer></script>
+<script src="js/brujula.js" defer></script>
+<script src="js/reserva.js" defer></script>
+<script src="js/lugar.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

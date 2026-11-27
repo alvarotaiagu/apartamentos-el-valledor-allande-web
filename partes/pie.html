@@ -1,0 +1,52 @@
+<!-- ============ pie: el objeto se completa. La portada enseñaba 36° del horizonte, los de la ventana; el pie da la vuelta
+     entera: las cuatro sierras en los 360° alrededor de la casa, con los puntos cardinales, y el logo tal cual. ============ -->
+<footer class="pie" id="pie">
+  <div class="pie__horizonte" aria-hidden="true">
+<!--pie-360-->
+  </div>
+  <div class="env">
+    <p class="pie__vuelta">Las cuatro sierras, enteras: los 360° que se ven desde la casa.</p>
+    <div class="pie__cols">
+      <div class="pie__logo">
+        <img src="marca/logo.png" width="220" height="220" alt="Logotipo de Apartamentos El Valledor: cuatro trazos de sierra, una ramita de brezo, el nombre en oro y una llave" loading="lazy">
+      </div>
+      <div>
+        <h2 class="pie__h">Dónde</h2>
+        <p><!--pie-donde--></p>
+        <p><a href="#contacto">Cómo llegar</a></p>
+      </div>
+      <div>
+        <h2 class="pie__h">Reservas</h2>
+        <p><!--pie-contacto--></p>
+      </div>
+      <div>
+        <h2 class="pie__h">La casa</h2>
+        <p><a href="#apartamentos">Los tres apartamentos</a><br><a href="#alrededor">Qué hay alrededor</a><br><a href="#peregrinos">Peregrinos</a><br><a href="#reservar">Ver fechas</a></p>
+      </div>
+    </div>
+<!--creditos-->
+    <div class="pie__legal">
+      <nav aria-label="Legal"><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a><a href="accesibilidad.html">Accesibilidad</a><button type="button" id="abrir-cookies">Preferencias de cookies</button></nav>
+      <p><!--pie-titular--></p>
+    </div>
+  </div>
+</footer>
+
+<div class="cookies" id="cookies" role="region" aria-label="Aviso de cookies" hidden>
+  <p>Sin cookies de análisis ni de publicidad: solo se guarda en tu navegador que has visto este aviso. El mapa es de Google y solo se carga si lo pides. <a href="cookies.html">Más información</a></p>
+  <div class="cookies__acc">
+    <button class="btn btn--oro" type="button" id="ck-si">Entendido</button>
+    <button class="btn btn--linea" type="button" id="ck-no">Solo lo necesario</button>
+  </div>
+</div>
+
+<!-- el foco del teclado: un marco fino y, debajo, una pincelada de sierra que se afina en las puntas (lo coloca main.js) -->
+<svg class="foco-sierra" id="foco-sierra" aria-hidden="true" focusable="false"><path class="foco-sierra__marco"/><path class="foco-sierra__trazo"/></svg>
+
+<!-- MANDO DE MAQUETA (no viaja al cliente): solo con ?revision -->
+<div class="mando" id="mando" role="group" aria-label="Dos versiones de la misma web" hidden>
+  <span class="mando__eti">Versión</span>
+  <button type="button" data-densidad="sierras" aria-pressed="true">Sierras</button>
+  <button type="button" data-densidad="sobria" aria-pressed="false">Sobria</button>
+</div>
+<!-- fin del MANDO DE MAQUETA -->
